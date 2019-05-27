@@ -5,3 +5,7 @@
 NODE_ENV=development
 
 REACT_APP_SERVER=http://localhost:4000/api
+
+* Generate DB using sequelize
+
+./node_modules/.bin/sequelize db:migrate
