@@ -1,1 +1,2 @@
-Welcome to the farms-mon-api wiki!
+## To access the graphql interface
+`http://localhost:4000/graphiql`
